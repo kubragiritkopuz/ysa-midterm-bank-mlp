@@ -1,0 +1,11 @@
+{
+  "final_config": "M4",
+  "seeds": [
+    31085,
+    31183,
+    31283
+  ],
+  "primary_seed": 31085,
+  "es_split_seed": 31085,
+  "threshold": 0.5
+}

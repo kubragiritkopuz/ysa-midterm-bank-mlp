@@ -1,0 +1,503 @@
+{
+  "final_config_name": "M4",
+  "final_config": {
+    "optimizer": "adamw",
+    "hidden": [
+      32
+    ],
+    "activation": "relu",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "dropout": 0.0,
+    "scaler": "minmax",
+    "clip": false,
+    "scheduler": true
+  },
+  "selection": {
+    "manual_best": [
+      "M4",
+      0.4036368716070789
+    ],
+    "random_best": [
+      "R6",
+      0.4015604231890335
+    ],
+    "rule": "development 3-kat i\u00e7 CV mean AP en y\u00fcksek"
+  },
+  "seeds": [
+    31085,
+    31183,
+    31283
+  ],
+  "primary_seed": 31085,
+  "es_split_seed": 31085,
+  "threshold": 0.5,
+  "per_seed": {
+    "31085": {
+      "best_epoch": 14,
+      "stopped_epoch": 29,
+      "best_val_loss": 0.2828068435192108,
+      "train_time_s": 1.24,
+      "n_params": 2081,
+      "n_inputs": 63,
+      "warning": "",
+      "learned_stats": {
+        "num_clip_scaler": {
+          "scale_": [
+            0.014286,
+            0.029412
+          ],
+          "min_": [
+            -0.257143,
+            -0.029412
+          ],
+          "data_min_": [
+            18.0,
+            1.0
+          ],
+          "data_max_": [
+            88.0,
+            35.0
+          ],
+          "data_range_": [
+            70.0,
+            34.0
+          ]
+        },
+        "num_scaler": {
+          "scale_": [
+            0.05,
+            0.166667,
+            0.208333,
+            0.389712,
+            0.041841,
+            0.226757,
+            0.003781
+          ],
+          "min_": [
+            0.05,
+            0.0,
+            0.708333,
+            -35.9318,
+            2.125523,
+            -0.143991,
+            -18.765974
+          ],
+          "data_min_": [
+            -1.0,
+            0.0,
+            -3.4,
+            92.201,
+            -50.8,
+            0.635,
+            4963.6
+          ],
+          "data_max_": [
+            19.0,
+            6.0,
+            1.4,
+            94.767,
+            -26.9,
+            5.045,
+            5228.1
+          ],
+          "data_range_": [
+            20.0,
+            6.0,
+            4.8,
+            2.566,
+            23.9,
+            4.41,
+            264.5
+          ]
+        },
+        "ohe_categories": {
+          "job": [
+            "admin.",
+            "blue-collar",
+            "entrepreneur",
+            "housemaid",
+            "management",
+            "retired",
+            "self-employed",
+            "services",
+            "student",
+            "technician",
+            "unemployed",
+            "unknown"
+          ],
+          "marital": [
+            "divorced",
+            "married",
+            "single",
+            "unknown"
+          ],
+          "education": [
+            "basic.4y",
+            "basic.6y",
+            "basic.9y",
+            "high.school",
+            "illiterate",
+            "professional.course",
+            "university.degree",
+            "unknown"
+          ],
+          "default": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "housing": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "loan": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "contact": [
+            "cellular",
+            "telephone"
+          ],
+          "month": [
+            "apr",
+            "aug",
+            "dec",
+            "jul",
+            "jun",
+            "mar",
+            "may",
+            "nov",
+            "oct",
+            "sep"
+          ],
+          "day_of_week": [
+            "fri",
+            "mon",
+            "thu",
+            "tue",
+            "wed"
+          ],
+          "poutcome": [
+            "failure",
+            "nonexistent",
+            "success"
+          ]
+        }
+      }
+    },
+    "31183": {
+      "best_epoch": 16,
+      "stopped_epoch": 31,
+      "best_val_loss": 0.28157493472099304,
+      "train_time_s": 1.32,
+      "n_params": 2081,
+      "n_inputs": 63,
+      "warning": "",
+      "learned_stats": {
+        "num_clip_scaler": {
+          "scale_": [
+            0.014286,
+            0.029412
+          ],
+          "min_": [
+            -0.257143,
+            -0.029412
+          ],
+          "data_min_": [
+            18.0,
+            1.0
+          ],
+          "data_max_": [
+            88.0,
+            35.0
+          ],
+          "data_range_": [
+            70.0,
+            34.0
+          ]
+        },
+        "num_scaler": {
+          "scale_": [
+            0.05,
+            0.166667,
+            0.208333,
+            0.389712,
+            0.041841,
+            0.226757,
+            0.003781
+          ],
+          "min_": [
+            0.05,
+            0.0,
+            0.708333,
+            -35.9318,
+            2.125523,
+            -0.143991,
+            -18.765974
+          ],
+          "data_min_": [
+            -1.0,
+            0.0,
+            -3.4,
+            92.201,
+            -50.8,
+            0.635,
+            4963.6
+          ],
+          "data_max_": [
+            19.0,
+            6.0,
+            1.4,
+            94.767,
+            -26.9,
+            5.045,
+            5228.1
+          ],
+          "data_range_": [
+            20.0,
+            6.0,
+            4.8,
+            2.566,
+            23.9,
+            4.41,
+            264.5
+          ]
+        },
+        "ohe_categories": {
+          "job": [
+            "admin.",
+            "blue-collar",
+            "entrepreneur",
+            "housemaid",
+            "management",
+            "retired",
+            "self-employed",
+            "services",
+            "student",
+            "technician",
+            "unemployed",
+            "unknown"
+          ],
+          "marital": [
+            "divorced",
+            "married",
+            "single",
+            "unknown"
+          ],
+          "education": [
+            "basic.4y",
+            "basic.6y",
+            "basic.9y",
+            "high.school",
+            "illiterate",
+            "professional.course",
+            "university.degree",
+            "unknown"
+          ],
+          "default": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "housing": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "loan": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "contact": [
+            "cellular",
+            "telephone"
+          ],
+          "month": [
+            "apr",
+            "aug",
+            "dec",
+            "jul",
+            "jun",
+            "mar",
+            "may",
+            "nov",
+            "oct",
+            "sep"
+          ],
+          "day_of_week": [
+            "fri",
+            "mon",
+            "thu",
+            "tue",
+            "wed"
+          ],
+          "poutcome": [
+            "failure",
+            "nonexistent",
+            "success"
+          ]
+        }
+      }
+    },
+    "31283": {
+      "best_epoch": 26,
+      "stopped_epoch": 41,
+      "best_val_loss": 0.2836996614933014,
+      "train_time_s": 1.81,
+      "n_params": 2081,
+      "n_inputs": 63,
+      "warning": "",
+      "learned_stats": {
+        "num_clip_scaler": {
+          "scale_": [
+            0.014286,
+            0.029412
+          ],
+          "min_": [
+            -0.257143,
+            -0.029412
+          ],
+          "data_min_": [
+            18.0,
+            1.0
+          ],
+          "data_max_": [
+            88.0,
+            35.0
+          ],
+          "data_range_": [
+            70.0,
+            34.0
+          ]
+        },
+        "num_scaler": {
+          "scale_": [
+            0.05,
+            0.166667,
+            0.208333,
+            0.389712,
+            0.041841,
+            0.226757,
+            0.003781
+          ],
+          "min_": [
+            0.05,
+            0.0,
+            0.708333,
+            -35.9318,
+            2.125523,
+            -0.143991,
+            -18.765974
+          ],
+          "data_min_": [
+            -1.0,
+            0.0,
+            -3.4,
+            92.201,
+            -50.8,
+            0.635,
+            4963.6
+          ],
+          "data_max_": [
+            19.0,
+            6.0,
+            1.4,
+            94.767,
+            -26.9,
+            5.045,
+            5228.1
+          ],
+          "data_range_": [
+            20.0,
+            6.0,
+            4.8,
+            2.566,
+            23.9,
+            4.41,
+            264.5
+          ]
+        },
+        "ohe_categories": {
+          "job": [
+            "admin.",
+            "blue-collar",
+            "entrepreneur",
+            "housemaid",
+            "management",
+            "retired",
+            "self-employed",
+            "services",
+            "student",
+            "technician",
+            "unemployed",
+            "unknown"
+          ],
+          "marital": [
+            "divorced",
+            "married",
+            "single",
+            "unknown"
+          ],
+          "education": [
+            "basic.4y",
+            "basic.6y",
+            "basic.9y",
+            "high.school",
+            "illiterate",
+            "professional.course",
+            "university.degree",
+            "unknown"
+          ],
+          "default": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "housing": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "loan": [
+            "no",
+            "unknown",
+            "yes"
+          ],
+          "contact": [
+            "cellular",
+            "telephone"
+          ],
+          "month": [
+            "apr",
+            "aug",
+            "dec",
+            "jul",
+            "jun",
+            "mar",
+            "may",
+            "nov",
+            "oct",
+            "sep"
+          ],
+          "day_of_week": [
+            "fri",
+            "mon",
+            "thu",
+            "tue",
+            "wed"
+          ],
+          "poutcome": [
+            "failure",
+            "nonexistent",
+            "success"
+          ]
+        }
+      }
+    }
+  }
+}
