@@ -1,0 +1,22 @@
+değişken,tür,açıklama,özel_kod_karar
+age,sayısal,Müşterinin yaşı,—
+job,kategorik,Meslek (12 kategori),unknown = ayrı kategori
+marital,kategorik,Medeni durum (divorced = boşanmış veya dul),unknown = ayrı kategori
+education,kategorik,Eğitim düzeyi,unknown = ayrı kategori
+default,kategorik,Temerrüde düşmüş kredisi var mı?,unknown = ayrı kategori; yes yalnızca 1 gözlem
+housing,kategorik,Konut kredisi var mı?,unknown = ayrı kategori
+loan,kategorik,Bireysel kredisi var mı?,unknown = ayrı kategori
+contact,kategorik,"İletişim türü (cellular, telephone)",—
+month,kategorik,Son temasın yapıldığı ay,—
+day_of_week,kategorik,Son temasın yapıldığı haftanın günü,—
+duration,sayısal,Son görüşmenin süresi (sn),ÇIKARILDI: görüşme öncesinde bilinmiyor
+campaign,sayısal,Bu kampanyadaki temas sayısı (son temas dahil),kırpma adayı (p1–p99)
+pdays,sayısal,Önceki kampanyadaki son temastan bu yana geçen gün,999 = gün bilgisi yok → pdays_known; 999 → -1
+previous,sayısal,Bu kampanyadan önceki temas sayısı,—
+poutcome,kategorik,Önceki kampanyanın sonucu,—
+emp.var.rate,sayısal,İstihdam değişim oranı (üç aylık),dönem değişkeni
+cons.price.idx,sayısal,Tüketici fiyat endeksi (aylık),dönem değişkeni
+cons.conf.idx,sayısal,Tüketici güven endeksi (aylık),dönem değişkeni
+euribor3m,sayısal,3 aylık Euribor (günlük),dönem değişkeni
+nr.employed,sayısal,"Çalışan sayısı, bin kişi (üç aylık)",dönem değişkeni
+y,ikili (hedef),Vadeli mevduat açtı mı?,"yes = 1, no = 0"

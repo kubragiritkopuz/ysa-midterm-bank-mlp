@@ -1,0 +1,11 @@
+,kategori_sayısı,unknown_n,unknown_%
+job,12,34,1.04
+marital,4,10,0.3
+education,8,136,4.15
+default,3,613,18.69
+housing,3,76,2.32
+loan,3,76,2.32
+contact,2,0,0.0
+month,10,0,0.0
+day_of_week,5,0,0.0
+poutcome,3,0,0.0
